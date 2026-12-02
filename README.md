@@ -94,7 +94,31 @@ python run_tests.py
 ````
 
 ## More detail
+
 To see in more depth how each of them works, consult the README of each module:
 - [gandalf/train/README.md](gandalf/train/README.md)
 - [gandalf/test/README.md](gandalf/test/README.md)
 - [gandalf/visualization/README.md](gandalf/visualization/README.md)
+
+## Publications
+
+If you use GANDALF in your research, please cite:
+
+````bibtex
+@article{regueiro2026gandalf,
+  title={GANDALF: Generative adversarial networks for disentangling and learning framework},
+  author={Regueiro, {\'A}ngel and Santove{\~n}a, Ra{\'u}l and {\'A}lvarez, Marco Antonio and P{\'e}rez-Couto, Xabier and Manteiga, Minia and Dafonte, Carlos},
+  journal={SoftwareX},
+  volume={35},
+  pages={102957},
+  year={2026},
+  publisher={Elsevier},
+  doi={10.1016/j.softx.2026.102957}
+}
+````
+
+All publications related to GANDALF are listed below. The first one describes the framework itself: its design, usage and performance. The other two are case studies on astronomical spectra, but GANDALF can be applied to any field involving signal processing. These two publications are also useful for better understanding the framework and its possibilities. If you find them useful, you can cite them as well.
+
+- Á. Regueiro, R. Santoveña, M.A. Álvarez, X. Pérez-Couto, M. Manteiga, C. Dafonte. GANDALF: Generative adversarial networks for disentangling and learning framework. SoftwareX 35, 102957, 2026. [doi.org/10.1016/j.softx.2026.102957](https://doi.org/10.1016/j.softx.2026.102957)
+- R. Santoveña, C. Dafonte, M. Manteiga. A method based on Generative Adversarial Networks for disentangling physical and chemical properties of stars in astronomical spectra. Applied Soft Computing 174, 112954, 2025. [doi.org/10.1016/j.asoc.2025.112954](https://doi.org/10.1016/j.asoc.2025.112954)
+- M. Manteiga, R. Santoveña, M.A. Álvarez, C. Dafonte, M.G. Penedo, S. Navarro, L. Corral. Disentangling stellar atmospheric parameters in astronomical spectra using Generative Adversarial Neural Networks: Application to Gaia/RVS parameterisation. Astronomy & Astrophysics 694, A326, 2025. [doi.org/10.1051/0004-6361/202451786](https://doi.org/10.1051/0004-6361/202451786)
